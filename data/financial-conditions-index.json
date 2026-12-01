@@ -1,13 +1,13 @@
 {
   "version": 1,
   "status": "live",
-  "generatedAt": "2026-12-01T02:40:42.519Z",
-  "asOfDate": "2026-11-27",
+  "generatedAt": "2026-12-01T22:52:08.223Z",
+  "asOfDate": "2026-11-30",
   "index": {
-    "score": 66.3,
+    "score": 66.5,
     "regime": "Tight",
-    "change1w": 6.3,
-    "change1m": 6.5,
+    "change1w": 7.8,
+    "change1m": 7.2,
     "momentum": "Tightening",
     "mainDriver": "Real-rate pressure"
   },
@@ -16,10 +16,10 @@
       "id": "real_rates",
       "label": "Real-rate pressure",
       "weight": 0.2,
-      "rawValue": 2.79,
+      "rawValue": 2.78,
       "unit": "%",
-      "zScore": 2.35,
-      "contribution": 0.471,
+      "zScore": 2.3,
+      "contribution": 0.46,
       "pressure": "tightening",
       "description": "Higher real yields increase the real cost of capital and tighten duration-sensitive financial conditions."
     },
@@ -27,45 +27,34 @@
       "id": "funding",
       "label": "Overnight funding spread",
       "weight": 0.15,
-      "rawValue": 8,
+      "rawValue": 13,
       "unit": "bp",
-      "zScore": 1.65,
-      "contribution": 0.247,
+      "zScore": 2.44,
+      "contribution": 0.366,
       "pressure": "tightening",
       "description": "SOFR relative to the administered reserve rate captures pressure in secured overnight funding."
-    },
-    {
-      "id": "cp_spread",
-      "label": "Commercial-paper spread",
-      "weight": 0.2,
-      "rawValue": 12,
-      "unit": "bp",
-      "zScore": 1.02,
-      "contribution": 0.204,
-      "pressure": "tightening",
-      "description": "The AA nonfinancial commercial-paper premium over Treasury bills is a direct short-term credit and funding signal."
-    },
-    {
-      "id": "long_yield",
-      "label": "Long-end yield pressure",
-      "weight": 0.1,
-      "rawValue": 4.94,
-      "unit": "%",
-      "zScore": 1.78,
-      "contribution": 0.178,
-      "pressure": "tightening",
-      "description": "Higher long-term Treasury yields tighten financing conditions for duration-sensitive borrowers and assets."
     },
     {
       "id": "curve",
       "label": "Yield-curve inversion",
       "weight": 0.1,
-      "rawValue": -25,
+      "rawValue": -19,
       "unit": "bp",
-      "zScore": 1.42,
-      "contribution": 0.142,
+      "zScore": 1.85,
+      "contribution": 0.185,
       "pressure": "tightening",
       "description": "A more inverted 2s10s curve is treated as a tighter policy and credit-cycle configuration."
+    },
+    {
+      "id": "long_yield",
+      "label": "Long-end yield pressure",
+      "weight": 0.1,
+      "rawValue": 4.93,
+      "unit": "%",
+      "zScore": 1.74,
+      "contribution": 0.174,
+      "pressure": "tightening",
+      "description": "Higher long-term Treasury yields tighten financing conditions for duration-sensitive borrowers and assets."
     },
     {
       "id": "dollar",
@@ -73,10 +62,21 @@
       "weight": 0.15,
       "rawValue": 123.99,
       "unit": "index",
-      "zScore": 0.74,
-      "contribution": 0.111,
+      "zScore": 0.75,
+      "contribution": 0.112,
       "pressure": "tightening",
       "description": "A stronger broad U.S. dollar can tighten global dollar funding and external financial conditions."
+    },
+    {
+      "id": "cp_spread",
+      "label": "Commercial-paper spread",
+      "weight": 0.2,
+      "rawValue": 8,
+      "unit": "bp",
+      "zScore": 0.35,
+      "contribution": 0.069,
+      "pressure": "tightening",
+      "description": "The AA nonfinancial commercial-paper premium over Treasury bills is a direct short-term credit and funding signal."
     },
     {
       "id": "reserve_liquidity",
@@ -91,11 +91,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2021-09-14",
-      "score": 43.7,
-      "regime": "Neutral"
-    },
     {
       "date": "2021-09-15",
       "score": 43.9,
@@ -6590,6 +6585,11 @@
       "date": "2026-11-27",
       "score": 66.3,
       "regime": "Tight"
+    },
+    {
+      "date": "2026-11-30",
+      "score": 66.5,
+      "regime": "Tight"
     }
   ],
   "sourceHealth": [
@@ -6598,24 +6598,24 @@
       "name": "2-Year Treasury Yield",
       "source": "Federal Reserve H.15",
       "status": "ok",
-      "latestDate": "2026-11-27",
-      "latestValue": 4.69
+      "latestDate": "2026-11-30",
+      "latestValue": 4.74
     },
     {
       "id": "DGS10",
       "name": "10-Year Treasury Yield",
       "source": "Federal Reserve H.15",
       "status": "ok",
-      "latestDate": "2026-11-27",
-      "latestValue": 4.94
+      "latestDate": "2026-11-30",
+      "latestValue": 4.93
     },
     {
       "id": "DFII10",
       "name": "10-Year Real Treasury Yield",
       "source": "Federal Reserve H.15",
       "status": "ok",
-      "latestDate": "2026-11-27",
-      "latestValue": 2.79
+      "latestDate": "2026-11-30",
+      "latestValue": 2.78
     },
     {
       "id": "DCPN3M",
@@ -6630,23 +6630,23 @@
       "name": "3-Month Treasury Bill Rate",
       "source": "Federal Reserve H.15",
       "status": "ok",
-      "latestDate": "2026-11-27",
-      "latestValue": 4.17
+      "latestDate": "2026-11-30",
+      "latestValue": 4.21
     },
     {
       "id": "SOFR",
       "name": "Secured Overnight Financing Rate",
       "source": "Federal Reserve Bank of New York",
       "status": "ok",
-      "latestDate": "2026-11-27",
-      "latestValue": 3.98
+      "latestDate": "2026-11-30",
+      "latestValue": 4.03
     },
     {
       "id": "IORB",
       "name": "Interest Rate on Reserve Balances",
       "source": "Federal Reserve Board",
       "status": "ok",
-      "latestDate": "2026-12-01",
+      "latestDate": "2026-12-02",
       "latestValue": 3.9
     },
     {
