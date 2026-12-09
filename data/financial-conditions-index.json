@@ -1,13 +1,13 @@
 {
   "version": 1,
   "status": "live",
-  "generatedAt": "2026-12-08T15:42:10.448Z",
-  "asOfDate": "2026-12-04",
+  "generatedAt": "2026-12-09T01:56:49.508Z",
+  "asOfDate": "2026-12-07",
   "index": {
-    "score": 63.4,
+    "score": 60.7,
     "regime": "Tight",
-    "change1w": -2.9,
-    "change1m": 3.7,
+    "change1w": -6,
+    "change1m": 2.6,
     "momentum": "Tightening",
     "mainDriver": "Real-rate pressure"
   },
@@ -16,12 +16,23 @@
       "id": "real_rates",
       "label": "Real-rate pressure",
       "weight": 0.2,
-      "rawValue": 2.9,
+      "rawValue": 2.89,
       "unit": "%",
-      "zScore": 2.61,
-      "contribution": 0.522,
+      "zScore": 2.55,
+      "contribution": 0.511,
       "pressure": "tightening",
       "description": "Higher real yields increase the real cost of capital and tighten duration-sensitive financial conditions."
+    },
+    {
+      "id": "cp_spread",
+      "label": "Commercial-paper spread",
+      "weight": 0.2,
+      "rawValue": null,
+      "unit": "bp",
+      "zScore": -1.01,
+      "contribution": -0.202,
+      "pressure": "easing",
+      "description": "The AA nonfinancial commercial-paper premium over Treasury bills is a direct short-term credit and funding signal."
     },
     {
       "id": "long_yield",
@@ -29,8 +40,8 @@
       "weight": 0.1,
       "rawValue": 5.01,
       "unit": "%",
-      "zScore": 1.95,
-      "contribution": 0.195,
+      "zScore": 1.94,
+      "contribution": 0.194,
       "pressure": "tightening",
       "description": "Higher long-term Treasury yields tighten financing conditions for duration-sensitive borrowers and assets."
     },
@@ -40,8 +51,8 @@
       "weight": 0.1,
       "rawValue": -22,
       "unit": "bp",
-      "zScore": 1.67,
-      "contribution": 0.167,
+      "zScore": 1.69,
+      "contribution": 0.169,
       "pressure": "tightening",
       "description": "A more inverted 2s10s curve is treated as a tighter policy and credit-cycle configuration."
     },
@@ -51,7 +62,7 @@
       "weight": 0.15,
       "rawValue": 124.59,
       "unit": "index",
-      "zScore": 0.95,
+      "zScore": 0.96,
       "contribution": 0.143,
       "pressure": "tightening",
       "description": "A stronger broad U.S. dollar can tighten global dollar funding and external financial conditions."
@@ -77,25 +88,9 @@
       "contribution": -0.027,
       "pressure": "easing",
       "description": "Falling reserve balances increase the liquidity-pressure contribution to the index."
-    },
-    {
-      "id": "cp_spread",
-      "label": "Commercial-paper spread",
-      "weight": 0.2,
-      "rawValue": 6,
-      "unit": "bp",
-      "zScore": 0.01,
-      "contribution": 0.002,
-      "pressure": "neutral",
-      "description": "The AA nonfinancial commercial-paper premium over Treasury bills is a direct short-term credit and funding signal."
     }
   ],
   "history": [
-    {
-      "date": "2021-09-21",
-      "score": 43.8,
-      "regime": "Neutral"
-    },
     {
       "date": "2021-09-22",
       "score": 43.7,
@@ -6590,6 +6585,11 @@
       "date": "2026-12-04",
       "score": 63.4,
       "regime": "Tight"
+    },
+    {
+      "date": "2026-12-07",
+      "score": 60.7,
+      "regime": "Tight"
     }
   ],
   "sourceHealth": [
@@ -6598,7 +6598,7 @@
       "name": "2-Year Treasury Yield",
       "source": "Federal Reserve H.15",
       "status": "ok",
-      "latestDate": "2026-12-04",
+      "latestDate": "2026-12-07",
       "latestValue": 4.79
     },
     {
@@ -6606,7 +6606,7 @@
       "name": "10-Year Treasury Yield",
       "source": "Federal Reserve H.15",
       "status": "ok",
-      "latestDate": "2026-12-04",
+      "latestDate": "2026-12-07",
       "latestValue": 5.01
     },
     {
@@ -6614,8 +6614,8 @@
       "name": "10-Year Real Treasury Yield",
       "source": "Federal Reserve H.15",
       "status": "ok",
-      "latestDate": "2026-12-04",
-      "latestValue": 2.9
+      "latestDate": "2026-12-07",
+      "latestValue": 2.89
     },
     {
       "id": "DCPN3M",
@@ -6630,8 +6630,8 @@
       "name": "3-Month Treasury Bill Rate",
       "source": "Federal Reserve H.15",
       "status": "ok",
-      "latestDate": "2026-12-04",
-      "latestValue": 4.23
+      "latestDate": "2026-12-07",
+      "latestValue": 4.26
     },
     {
       "id": "SOFR",
@@ -6646,7 +6646,7 @@
       "name": "Interest Rate on Reserve Balances",
       "source": "Federal Reserve Board",
       "status": "ok",
-      "latestDate": "2026-12-08",
+      "latestDate": "2026-12-09",
       "latestValue": 3.9
     },
     {
