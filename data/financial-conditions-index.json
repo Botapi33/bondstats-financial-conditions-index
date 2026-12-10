@@ -1,14 +1,14 @@
 {
   "version": 1,
   "status": "live",
-  "generatedAt": "2026-12-09T18:03:58.737Z",
-  "asOfDate": "2026-12-07",
+  "generatedAt": "2026-12-10T08:54:33.598Z",
+  "asOfDate": "2026-12-08",
   "index": {
-    "score": 60.7,
+    "score": 61,
     "regime": "Tight",
     "change1w": -6,
-    "change1m": 2.6,
-    "momentum": "Tightening",
+    "change1m": 0.2,
+    "momentum": "Stable",
     "mainDriver": "Real-rate pressure"
   },
   "components": [
@@ -16,10 +16,10 @@
       "id": "real_rates",
       "label": "Real-rate pressure",
       "weight": 0.2,
-      "rawValue": 2.89,
+      "rawValue": 2.88,
       "unit": "%",
-      "zScore": 2.55,
-      "contribution": 0.511,
+      "zScore": 2.5,
+      "contribution": 0.5,
       "pressure": "tightening",
       "description": "Higher real yields increase the real cost of capital and tighten duration-sensitive financial conditions."
     },
@@ -35,26 +35,26 @@
       "description": "The AA nonfinancial commercial-paper premium over Treasury bills is a direct short-term credit and funding signal."
     },
     {
+      "id": "curve",
+      "label": "Yield-curve inversion",
+      "weight": 0.1,
+      "rawValue": -18,
+      "unit": "bp",
+      "zScore": 1.98,
+      "contribution": 0.198,
+      "pressure": "tightening",
+      "description": "A more inverted 2s10s curve is treated as a tighter policy and credit-cycle configuration."
+    },
+    {
       "id": "long_yield",
       "label": "Long-end yield pressure",
       "weight": 0.1,
       "rawValue": 5.01,
       "unit": "%",
-      "zScore": 1.94,
-      "contribution": 0.194,
+      "zScore": 1.93,
+      "contribution": 0.193,
       "pressure": "tightening",
       "description": "Higher long-term Treasury yields tighten financing conditions for duration-sensitive borrowers and assets."
-    },
-    {
-      "id": "curve",
-      "label": "Yield-curve inversion",
-      "weight": 0.1,
-      "rawValue": -22,
-      "unit": "bp",
-      "zScore": 1.69,
-      "contribution": 0.169,
-      "pressure": "tightening",
-      "description": "A more inverted 2s10s curve is treated as a tighter policy and credit-cycle configuration."
     },
     {
       "id": "dollar",
@@ -63,7 +63,7 @@
       "rawValue": 124.59,
       "unit": "index",
       "zScore": 0.96,
-      "contribution": 0.143,
+      "contribution": 0.144,
       "pressure": "tightening",
       "description": "A stronger broad U.S. dollar can tighten global dollar funding and external financial conditions."
     },
@@ -74,7 +74,7 @@
       "rawValue": 1,
       "unit": "bp",
       "zScore": 0.47,
-      "contribution": 0.071,
+      "contribution": 0.07,
       "pressure": "tightening",
       "description": "SOFR relative to the administered reserve rate captures pressure in secured overnight funding."
     },
@@ -91,11 +91,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2021-09-22",
-      "score": 43.7,
-      "regime": "Neutral"
-    },
     {
       "date": "2021-09-23",
       "score": 44.1,
@@ -6590,6 +6585,11 @@
       "date": "2026-12-07",
       "score": 60.7,
       "regime": "Tight"
+    },
+    {
+      "date": "2026-12-08",
+      "score": 61,
+      "regime": "Tight"
     }
   ],
   "sourceHealth": [
@@ -6598,15 +6598,15 @@
       "name": "2-Year Treasury Yield",
       "source": "Federal Reserve H.15",
       "status": "ok",
-      "latestDate": "2026-12-07",
-      "latestValue": 4.79
+      "latestDate": "2026-12-08",
+      "latestValue": 4.83
     },
     {
       "id": "DGS10",
       "name": "10-Year Treasury Yield",
       "source": "Federal Reserve H.15",
       "status": "ok",
-      "latestDate": "2026-12-07",
+      "latestDate": "2026-12-08",
       "latestValue": 5.01
     },
     {
@@ -6614,8 +6614,8 @@
       "name": "10-Year Real Treasury Yield",
       "source": "Federal Reserve H.15",
       "status": "ok",
-      "latestDate": "2026-12-07",
-      "latestValue": 2.89
+      "latestDate": "2026-12-08",
+      "latestValue": 2.88
     },
     {
       "id": "DCPN3M",
@@ -6630,7 +6630,7 @@
       "name": "3-Month Treasury Bill Rate",
       "source": "Federal Reserve H.15",
       "status": "ok",
-      "latestDate": "2026-12-07",
+      "latestDate": "2026-12-08",
       "latestValue": 4.26
     },
     {
@@ -6646,8 +6646,8 @@
       "name": "Interest Rate on Reserve Balances",
       "source": "Federal Reserve Board",
       "status": "ok",
-      "latestDate": "2026-12-09",
-      "latestValue": 3.9
+      "latestDate": "2026-12-10",
+      "latestValue": 4.15
     },
     {
       "id": "IOER",
