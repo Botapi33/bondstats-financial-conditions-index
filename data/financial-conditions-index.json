@@ -1,14 +1,14 @@
 {
   "version": 1,
   "status": "live",
-  "generatedAt": "2026-12-11T05:59:06.770Z",
-  "asOfDate": "2026-12-09",
+  "generatedAt": "2026-12-12T01:40:13.594Z",
+  "asOfDate": "2026-12-10",
   "index": {
-    "score": 60.4,
+    "score": 60,
     "regime": "Tight",
-    "change1w": -6.3,
-    "change1m": 0.1,
-    "momentum": "Stable",
+    "change1w": -5.2,
+    "change1m": 1.6,
+    "momentum": "Tightening",
     "mainDriver": "Real-rate pressure"
   },
   "components": [
@@ -16,10 +16,10 @@
       "id": "real_rates",
       "label": "Real-rate pressure",
       "weight": 0.2,
-      "rawValue": 2.81,
+      "rawValue": 2.8,
       "unit": "%",
-      "zScore": 2.26,
-      "contribution": 0.451,
+      "zScore": 2.21,
+      "contribution": 0.442,
       "pressure": "tightening",
       "description": "Higher real yields increase the real cost of capital and tighten duration-sensitive financial conditions."
     },
@@ -27,10 +27,10 @@
       "id": "curve",
       "label": "Yield-curve inversion",
       "weight": 0.1,
-      "rawValue": -14,
+      "rawValue": -15,
       "unit": "bp",
-      "zScore": 2.28,
-      "contribution": 0.228,
+      "zScore": 2.22,
+      "contribution": 0.222,
       "pressure": "tightening",
       "description": "A more inverted 2s10s curve is treated as a tighter policy and credit-cycle configuration."
     },
@@ -49,10 +49,10 @@
       "id": "long_yield",
       "label": "Long-end yield pressure",
       "weight": 0.1,
-      "rawValue": 4.92,
+      "rawValue": 4.93,
       "unit": "%",
-      "zScore": 1.62,
-      "contribution": 0.162,
+      "zScore": 1.65,
+      "contribution": 0.165,
       "pressure": "tightening",
       "description": "Higher long-term Treasury yields tighten financing conditions for duration-sensitive borrowers and assets."
     },
@@ -62,8 +62,8 @@
       "weight": 0.15,
       "rawValue": 124.59,
       "unit": "index",
-      "zScore": 0.96,
-      "contribution": 0.144,
+      "zScore": 0.97,
+      "contribution": 0.145,
       "pressure": "tightening",
       "description": "A stronger broad U.S. dollar can tighten global dollar funding and external financial conditions."
     },
@@ -71,10 +71,10 @@
       "id": "funding",
       "label": "Overnight funding spread",
       "weight": 0.15,
-      "rawValue": 1,
+      "rawValue": 0,
       "unit": "bp",
-      "zScore": 0.47,
-      "contribution": 0.07,
+      "zScore": 0.31,
+      "contribution": 0.046,
       "pressure": "tightening",
       "description": "SOFR relative to the administered reserve rate captures pressure in secured overnight funding."
     },
@@ -91,11 +91,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2021-09-24",
-      "score": 44.5,
-      "regime": "Neutral"
-    },
     {
       "date": "2021-09-27",
       "score": 44.5,
@@ -6590,6 +6585,11 @@
       "date": "2026-12-09",
       "score": 60.4,
       "regime": "Tight"
+    },
+    {
+      "date": "2026-12-10",
+      "score": 60,
+      "regime": "Tight"
     }
   ],
   "sourceHealth": [
@@ -6598,7 +6598,7 @@
       "name": "2-Year Treasury Yield",
       "source": "Federal Reserve H.15",
       "status": "ok",
-      "latestDate": "2026-12-09",
+      "latestDate": "2026-12-10",
       "latestValue": 4.78
     },
     {
@@ -6606,16 +6606,16 @@
       "name": "10-Year Treasury Yield",
       "source": "Federal Reserve H.15",
       "status": "ok",
-      "latestDate": "2026-12-09",
-      "latestValue": 4.92
+      "latestDate": "2026-12-10",
+      "latestValue": 4.93
     },
     {
       "id": "DFII10",
       "name": "10-Year Real Treasury Yield",
       "source": "Federal Reserve H.15",
       "status": "ok",
-      "latestDate": "2026-12-09",
-      "latestValue": 2.81
+      "latestDate": "2026-12-10",
+      "latestValue": 2.8
     },
     {
       "id": "DCPN3M",
@@ -6630,23 +6630,23 @@
       "name": "3-Month Treasury Bill Rate",
       "source": "Federal Reserve H.15",
       "status": "ok",
-      "latestDate": "2026-12-09",
-      "latestValue": 4.26
+      "latestDate": "2026-12-10",
+      "latestValue": 4.25
     },
     {
       "id": "SOFR",
       "name": "Secured Overnight Financing Rate",
       "source": "Federal Reserve Bank of New York",
       "status": "ok",
-      "latestDate": "2026-12-09",
-      "latestValue": 3.91
+      "latestDate": "2026-12-10",
+      "latestValue": 4.15
     },
     {
       "id": "IORB",
       "name": "Interest Rate on Reserve Balances",
       "source": "Federal Reserve Board",
       "status": "ok",
-      "latestDate": "2026-12-11",
+      "latestDate": "2026-12-14",
       "latestValue": 4.15
     },
     {
