@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "status": "stale",
-  "generatedAt": "2026-12-12T01:40:13.594Z",
-  "asOfDate": "2026-12-10",
+  "status": "live",
+  "generatedAt": "2026-12-17T17:58:03.198Z",
+  "asOfDate": "2026-12-15",
   "index": {
-    "score": 60,
+    "score": 62.2,
     "regime": "Tight",
-    "change1w": -5.2,
-    "change1m": 1.6,
+    "change1w": 1.1,
+    "change1m": 2.5,
     "momentum": "Tightening",
     "mainDriver": "Real-rate pressure"
   },
@@ -16,10 +16,10 @@
       "id": "real_rates",
       "label": "Real-rate pressure",
       "weight": 0.2,
-      "rawValue": 2.8,
+      "rawValue": 2.77,
       "unit": "%",
-      "zScore": 2.21,
-      "contribution": 0.442,
+      "zScore": 2.07,
+      "contribution": 0.414,
       "pressure": "tightening",
       "description": "Higher real yields increase the real cost of capital and tighten duration-sensitive financial conditions."
     },
@@ -27,43 +27,21 @@
       "id": "curve",
       "label": "Yield-curve inversion",
       "weight": 0.1,
-      "rawValue": -15,
+      "rawValue": -17,
       "unit": "bp",
-      "zScore": 2.22,
-      "contribution": 0.222,
+      "zScore": 2.1,
+      "contribution": 0.21,
       "pressure": "tightening",
       "description": "A more inverted 2s10s curve is treated as a tighter policy and credit-cycle configuration."
-    },
-    {
-      "id": "cp_spread",
-      "label": "Commercial-paper spread",
-      "weight": 0.2,
-      "rawValue": null,
-      "unit": "bp",
-      "zScore": -1.01,
-      "contribution": -0.202,
-      "pressure": "easing",
-      "description": "The AA nonfinancial commercial-paper premium over Treasury bills is a direct short-term credit and funding signal."
-    },
-    {
-      "id": "long_yield",
-      "label": "Long-end yield pressure",
-      "weight": 0.1,
-      "rawValue": 4.93,
-      "unit": "%",
-      "zScore": 1.65,
-      "contribution": 0.165,
-      "pressure": "tightening",
-      "description": "Higher long-term Treasury yields tighten financing conditions for duration-sensitive borrowers and assets."
     },
     {
       "id": "dollar",
       "label": "Dollar pressure",
       "weight": 0.15,
-      "rawValue": 124.59,
+      "rawValue": 125.16,
       "unit": "index",
-      "zScore": 0.97,
-      "contribution": 0.145,
+      "zScore": 1.16,
+      "contribution": 0.174,
       "pressure": "tightening",
       "description": "A stronger broad U.S. dollar can tighten global dollar funding and external financial conditions."
     },
@@ -71,12 +49,34 @@
       "id": "funding",
       "label": "Overnight funding spread",
       "weight": 0.15,
-      "rawValue": 0,
+      "rawValue": 5,
       "unit": "bp",
-      "zScore": 0.31,
-      "contribution": 0.046,
+      "zScore": 1.11,
+      "contribution": 0.166,
       "pressure": "tightening",
       "description": "SOFR relative to the administered reserve rate captures pressure in secured overnight funding."
+    },
+    {
+      "id": "long_yield",
+      "label": "Long-end yield pressure",
+      "weight": 0.1,
+      "rawValue": 4.84,
+      "unit": "%",
+      "zScore": 1.33,
+      "contribution": 0.133,
+      "pressure": "tightening",
+      "description": "Higher long-term Treasury yields tighten financing conditions for duration-sensitive borrowers and assets."
+    },
+    {
+      "id": "cp_spread",
+      "label": "Commercial-paper spread",
+      "weight": 0.2,
+      "rawValue": 3,
+      "unit": "bp",
+      "zScore": -0.5,
+      "contribution": -0.099,
+      "pressure": "easing",
+      "description": "The AA nonfinancial commercial-paper premium over Treasury bills is a direct short-term credit and funding signal."
     },
     {
       "id": "reserve_liquidity",
@@ -91,21 +91,6 @@
     }
   ],
   "history": [
-    {
-      "date": "2021-09-27",
-      "score": 44.5,
-      "regime": "Neutral"
-    },
-    {
-      "date": "2021-09-28",
-      "score": 45,
-      "regime": "Neutral"
-    },
-    {
-      "date": "2021-09-29",
-      "score": 45.3,
-      "regime": "Neutral"
-    },
     {
       "date": "2021-09-30",
       "score": 45.1,
@@ -6578,7 +6563,7 @@
     },
     {
       "date": "2026-12-08",
-      "score": 61,
+      "score": 61.1,
       "regime": "Tight"
     },
     {
@@ -6588,7 +6573,22 @@
     },
     {
       "date": "2026-12-10",
-      "score": 60,
+      "score": 60.3,
+      "regime": "Tight"
+    },
+    {
+      "date": "2026-12-11",
+      "score": 59.5,
+      "regime": "Tight"
+    },
+    {
+      "date": "2026-12-14",
+      "score": 59.6,
+      "regime": "Tight"
+    },
+    {
+      "date": "2026-12-15",
+      "score": 62.2,
       "regime": "Tight"
     }
   ],
@@ -6597,71 +6597,81 @@
       "id": "DGS2",
       "name": "2-Year Treasury Yield",
       "source": "Federal Reserve H.15",
-      "status": "error",
-      "error": "This operation was aborted"
+      "status": "ok",
+      "latestDate": "2026-12-15",
+      "latestValue": 4.67
     },
     {
       "id": "DGS10",
       "name": "10-Year Treasury Yield",
       "source": "Federal Reserve H.15",
-      "status": "error",
-      "error": "This operation was aborted"
+      "status": "ok",
+      "latestDate": "2026-12-15",
+      "latestValue": 4.84
     },
     {
       "id": "DFII10",
       "name": "10-Year Real Treasury Yield",
       "source": "Federal Reserve H.15",
-      "status": "error",
-      "error": "This operation was aborted"
+      "status": "ok",
+      "latestDate": "2026-12-15",
+      "latestValue": 2.77
     },
     {
       "id": "DCPN3M",
       "name": "90-Day AA Nonfinancial Commercial Paper Rate",
       "source": "Federal Reserve H.15",
-      "status": "error",
-      "error": "This operation was aborted"
+      "status": "ok",
+      "latestDate": "2026-12-15",
+      "latestValue": 4.31
     },
     {
       "id": "DTB3",
       "name": "3-Month Treasury Bill Rate",
       "source": "Federal Reserve H.15",
-      "status": "error",
-      "error": "This operation was aborted"
+      "status": "ok",
+      "latestDate": "2026-12-15",
+      "latestValue": 4.28
     },
     {
       "id": "SOFR",
       "name": "Secured Overnight Financing Rate",
       "source": "Federal Reserve Bank of New York",
-      "status": "error",
-      "error": "This operation was aborted"
+      "status": "ok",
+      "latestDate": "2026-12-16",
+      "latestValue": 4.18
     },
     {
       "id": "IORB",
       "name": "Interest Rate on Reserve Balances",
       "source": "Federal Reserve Board",
-      "status": "error",
-      "error": "This operation was aborted"
+      "status": "ok",
+      "latestDate": "2026-12-17",
+      "latestValue": 4.15
     },
     {
       "id": "IOER",
       "name": "Interest Rate on Excess Reserves",
       "source": "Federal Reserve Board",
-      "status": "error",
-      "error": "This operation was aborted"
+      "status": "ok",
+      "latestDate": "2021-07-28",
+      "latestValue": 0.15
     },
     {
       "id": "DTWEXBGS",
       "name": "Nominal Broad U.S. Dollar Index",
       "source": "Federal Reserve H.10",
-      "status": "error",
-      "error": "This operation was aborted"
+      "status": "ok",
+      "latestDate": "2026-12-11",
+      "latestValue": 125.1602
     },
     {
       "id": "WRESBAL",
       "name": "Reserve Balances with Federal Reserve Banks",
       "source": "Federal Reserve H.4.1",
-      "status": "error",
-      "error": "This operation was aborted"
+      "status": "ok",
+      "latestDate": "2026-12-09",
+      "latestValue": 2992295
     }
   ],
   "methodology": {
@@ -6742,6 +6752,5 @@
       }
     ],
     "note": "The BS-FCI is a BondStats analytical composite, not an official Federal Reserve index. It uses official market and funding series and applies BondStats normalization and weighting."
-  },
-  "refreshAttemptAt": "2026-12-17T11:16:16.026Z"
+  }
 }
