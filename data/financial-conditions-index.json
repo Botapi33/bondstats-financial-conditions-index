@@ -6597,71 +6597,78 @@
       "id": "DGS2",
       "name": "2-Year Treasury Yield",
       "source": "Federal Reserve H.15",
-      "status": "error",
-      "error": "This operation was aborted"
+      "status": "ok",
+      "latestDate": "2026-12-17",
+      "latestValue": 4.81
     },
     {
       "id": "DGS10",
       "name": "10-Year Treasury Yield",
       "source": "Federal Reserve H.15",
-      "status": "error",
-      "error": "This operation was aborted"
+      "status": "ok",
+      "latestDate": "2026-12-17",
+      "latestValue": 4.99
     },
     {
       "id": "DFII10",
       "name": "10-Year Real Treasury Yield",
       "source": "Federal Reserve H.15",
       "status": "error",
-      "error": "This operation was aborted"
+      "error": "HTTP 403"
     },
     {
       "id": "DCPN3M",
       "name": "90-Day AA Nonfinancial Commercial Paper Rate",
       "source": "Federal Reserve H.15",
       "status": "error",
-      "error": "This operation was aborted"
+      "error": "HTTP 403"
     },
     {
       "id": "DTB3",
       "name": "3-Month Treasury Bill Rate",
       "source": "Federal Reserve H.15",
-      "status": "error",
-      "error": "This operation was aborted"
+      "status": "ok",
+      "latestDate": "2026-12-17",
+      "latestValue": 4.29
     },
     {
       "id": "SOFR",
       "name": "Secured Overnight Financing Rate",
       "source": "Federal Reserve Bank of New York",
-      "status": "error",
-      "error": "This operation was aborted"
+      "status": "ok",
+      "latestDate": "2026-12-17",
+      "latestValue": 4.17
     },
     {
       "id": "IORB",
       "name": "Interest Rate on Reserve Balances",
       "source": "Federal Reserve Board",
-      "status": "error",
-      "error": "This operation was aborted"
+      "status": "ok",
+      "latestDate": "2026-12-21",
+      "latestValue": 4.15
     },
     {
       "id": "IOER",
       "name": "Interest Rate on Excess Reserves",
       "source": "Federal Reserve Board",
-      "status": "error",
-      "error": "This operation was aborted"
+      "status": "ok",
+      "latestDate": "2021-07-28",
+      "latestValue": 0.15
     },
     {
       "id": "DTWEXBGS",
       "name": "Nominal Broad U.S. Dollar Index",
       "source": "Federal Reserve H.10",
       "status": "error",
-      "error": "This operation was aborted"
+      "error": "HTTP 403"
     },
     {
       "id": "WRESBAL",
       "name": "Reserve Balances with Federal Reserve Banks",
       "source": "Federal Reserve H.4.1",
-      "status": "error",
-      "error": "This operation was aborted"
+      "status": "ok",
+      "latestDate": "2026-12-16",
+      "latestValue": 2995713
     }
   ],
   "methodology": {
@@ -6743,5 +6750,5 @@
     ],
     "note": "The BS-FCI is a BondStats analytical composite, not an official Federal Reserve index. It uses official market and funding series and applies BondStats normalization and weighting."
   },
-  "refreshAttemptAt": "2026-12-18T20:49:33.279Z"
+  "refreshAttemptAt": "2026-12-21T05:56:08.291Z"
 }
