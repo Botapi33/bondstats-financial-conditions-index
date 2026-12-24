@@ -1,7 +1,7 @@
 {
   "version": 1,
   "status": "live",
-  "generatedAt": "2026-12-24T11:43:51.142Z",
+  "generatedAt": "2026-12-24T18:58:26.958Z",
   "asOfDate": "2026-12-22",
   "index": {
     "score": 61.9,
@@ -6638,8 +6638,8 @@
       "name": "Secured Overnight Financing Rate",
       "source": "Federal Reserve Bank of New York",
       "status": "ok",
-      "latestDate": "2026-12-22",
-      "latestValue": 4.17
+      "latestDate": "2026-12-23",
+      "latestValue": 4.19
     },
     {
       "id": "IORB",
